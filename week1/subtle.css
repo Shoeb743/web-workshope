@@ -1,0 +1,36 @@
+h1 {
+    font-family: Arial;
+    font-size: medium;
+    font-weight: 700;
+    text-decoration: solid;
+    border-style: dotted;
+    border-color: blue;
+    border-radius: 4cm;
+}
+
+#p1 {
+    font-family: 'Times New Roman', Times, serif;
+    border-top: 2px double yellow;
+    border-bottom: 5px dotted brown;
+    border-left: 3px groove red;
+    border-right: 6px dashed green;
+}
+
+#p2 {
+    font-family: Henny Penny;
+    font-size: medium;
+    font-style: oblique;
+    border: 2cm double aquamarine
+}
+
+#p3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to left, cyan, orange);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-image: url(ch.jpg);
+
+}

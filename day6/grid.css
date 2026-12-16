@@ -1,0 +1,33 @@
+div.Container{
+    background-color: forestgreen;
+    border:  10px solid rgb(122, 28, 28);
+    margin: 1%;
+    grid-template-columns: 25% 25%;
+    width: 75%;
+    text-align: center;
+}
+.anime{
+    background-color: khaki;
+    text-align: center;
+    margin: 0% 5% 0% 5%;
+    border: 8px solid rgb(122, 28, 28);
+  
+
+}
+div.Container2{
+    background-color: teal;
+    border: 20px dotted burlywood;
+    grid-template-columns: 25% 25% 25% 25% 25% 25% 25% 25%;
+    text-align: center;
+    font-size: 100%;
+    padding: 5%;
+
+}
+.anime2{
+    background-color: rgb(255, 239, 15);
+    border: 10px solid rgb(190, 13, 169);
+    text-align: center;
+    padding: 2%;
+    margin: 0% 10% 0% 10%;
+    font:bold;
+}

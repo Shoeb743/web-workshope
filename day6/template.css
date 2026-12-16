@@ -1,0 +1,21 @@
+div{
+    display: flex;
+    /* flex-direction: column; */
+    background-color: blue;
+    border: 15px solid red;
+    margin: 10%;
+    width:100%;
+    padding: 10%;
+}
+.child {
+    font-size: large;
+    background-color: azure;
+    border: 10px dotted palegreen;
+    margin: 10px;
+    width: 70px;
+    padding: 60px;
+}
+/* div{
+    display: flex;
+    flex-direction: column;
+} */

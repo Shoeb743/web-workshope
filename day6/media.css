@@ -1,0 +1,48 @@
+body{
+    background-color: greenyellow;
+}
+h1{
+    font-size: 60px;
+}
+p{
+    font-size: 45%;
+}
+@media(max-width:786px){
+    body{
+        background-color: gray;
+        width: 500px;
+    }
+    h1{
+
+        font-size: 90px;
+        color: rgb(26, 20, 144);
+        }
+    p{
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-size: xx-large;
+        color: gold;
+    }
+
+}
+@media(max-width:500px){
+    body{
+        background-color: rgb(35, 22, 177);
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        width: 320px;
+    }
+}
+@media(max-width:313px){
+    body{
+        background-color: rgb(154, 24, 141);
+        font-size: x-large;
+        width: 120px;
+    }
+}
+@media(max-width:120px){
+    body{
+        background-color: rgb(221, 26, 26);
+        font-style: italic;
+        width: 40px;
+       
+    }
+}

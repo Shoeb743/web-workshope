@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <div>
+        <h1>Form practice</h1>
+        <p>we can add the heading here</p>
+        <hr>
+        <h2>basic form label and input</h2>
+        <form action="" method="">
+            <label for="First Name">FirstName</label><br>
+            <input type="text" id="FirstName" placeholder="First name"><br>
+            <label for="Middle Name">MiddleName</label><br>
+            <input type="text" id="MiddleName"placeholder="Middle name"><br>
+            <label for="Last Name">LastName</label><br>
+            <input type="text" id="LastName"placeholder="Last name"><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            
+        </form>
+        <hr>
+        <form action="" method="post">
+            <label for="user">Username :</label><br>
+            <input type="text"  id="username" name="user" placeholder="Username"><br><br>
+            <label for="umail">Email :</label><br>
+            <input type="email" id="email" name="umail" placeholder="Email"><br><br>
+            <label for="user">Password :</label><br>
+            <input type="password" id="password" name="pass" placeholder="Password"><br><br>
+            <label for="user">url :</label><br>
+            <input type="url" id="url" name="url" placeholder="URL"><br><br> 
+            <button type="submit">Submit</button>
+        
+        </form>
+        <hr>
+        <br>
+        <h2>date and time</h2>
+        <form action="" method="post"><br><label for="date">Date:</label>
+            <input type="date" name="dob" id="dob"><br><label for="time">Time:</label>
+            <input type="time" name="time" id="time"><br><label for="date">Dtl:</label>
+            <input type="datetime-local" name="dtl" id="dtl"><br><label for="date">Month:</label>
+            <input type="month" name="month" id="month"><br><label for="date">Week:</label>
+            <input type="week" name="" id="week"><br>
+            <button type="submit">Submit</button>
+        </form>
+        <hr>
+        <form>
+            
+            <p>Select your Subject</p>  
+            <label for="interest">Subject </label>
+        </form>
+        <hr>
+        <form action="">
+            <label for=""> Select Subject ></label>
+            <select id="" name="">
+            <option value=""> ------ </option>
+            <option value="CSS"> CSS </option>
+            <option value="HTML"> HTML </option>
+            <option value="JS"> JS </option>
+            </select>
+            <button type="submit">Submit</button>
+
+        </form>
+        <hr>
+        <form action="">
+            <select name="Technology">
+                <optgroup label="Web Development">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JS</option>
+                </optgroup>
+                <optgroup label="Programming">
+                    <option value="python">PYTHON</option>
+                    <option value="java">JAVA</option>
+                    <option value="c">C</option>
+                </optgroup>
+            </select>
+            <br>
+            <label for="f">Feedback</label>
+            <br>
+            <textarea name="f" id="" rows="4" cols="9" placeholder="plz provide feedback" maxlength="500">
+
+            </textarea>
+
+        </form>
+        <form action="" enctype="multipart/form-data">
+            <label for="">Upload your file</label>
+            <input type="file" accept=".png,.jpg"><br>
+            <label for="">Upload your Multiple file</label>
+            <input type="file" accept="image/*,.pdf"><br>
+            <input type="color" id="" value="#fff000"><br>
+            <input type="range" id="" min="1" max="10" value="6"><br>
+            <label for="">This is disabled input</label>
+            <input type="text" id="" name="" value="xyz" disabled>
+            <label for="">This is a read only input</label>
+            <input type="text" id="" name="" value="abc" randomly>
+
+        </form>
+
+    </div>
+</body>
+</html>  

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="hover.css">
+    <style>
+        div {
+            height: 130px;
+            width: 120px;
+            background-color: navy;
+            border: 10px;
+            animation-name: Animationsh;
+            animation-duration: 3s;
+            animation-iteration-count: 3s;
+            animation-delay: 1s;
+        }
+
+        @keyframes Animationsh {
+            from {
+                background-color: darkviolet;
+            }
+
+            to {
+                background-color: darkred;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>hello world</p>
+    </div>
+    <div>
+        <h1 class="animate__animated animate__hinge">Pokemon</h1>
+
+    </div>
+    <div>
+        <h1 class="hvr-rotate">pokemon</h1>
+    </div>
+</body>
+
+</html>

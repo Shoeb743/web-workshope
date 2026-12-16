@@ -1,0 +1,1 @@
+select SYSTEM_USER AS loginuser
