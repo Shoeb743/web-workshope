@@ -1,174 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <meta name="description" content="Portfolio of Mohammed Shoeb Shaikh, Computer Engineering student interested in web development, AI and technology.">
+    <title>Mohammed Shoeb Shaikh | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <nav class="nav">
-            <div class="logo">
-                Shoeb Shaikh
-
-            </div>
-            <ul>
-                <li><a href="#home">Home</li>
-                <li><a href="#about">About</li>
-                <li><a href="#skills">Skills</li>
-                <li><a href="#projects">Projects</li>
-                <li><a href="#contact">Contact</li>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="logo" href="#home">Shoeb<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
+
     <main>
-        <aside>
-            <div class="profile">
-                <img src="shoeb.jpeg" alt="My Photo">
-
-                <h2>Mohammed Shoeb Shaikh</h2>
-                <p>CSE - AIML Student</p>
-
-                <hr>
-
-                <h3>About Me</h3>
-                <p>
-                    I am a computer engineering student interested
-                    in technology, coding and learning new skills.
+        <section class="hero container" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">COMPUTER ENGINEERING · CSE-AIML</p>
+                <h1>Hello, I'm <span>Mohammed Shoeb Shaikh.</span></h1>
+                <h2>Student, learner and technology enthusiast.</h2>
+                <p class="hero-description">
+                    I enjoy exploring technology, building practical projects and developing my skills
+                    in web development, programming and artificial intelligence.
                 </p>
-
-                <h3>Education</h3>
-                <p>B.E. Computer Engineering - AIML</p>
-
-                <h3>Interests</h3>
-                <p>AI & ML | Web Development | Leadership</p>
-
-                <h3>Connect With Me</h3>
-                <p>GitHub</p>
-                <p>LinkedIn</p>
-                <p>Email</p>
-            </div>
-        </aside>
-
-        <section>
-            <div class="home" id="home">
-                <h1>Hello, I'm Mohammed Shoeb Shaikh</h1>
-                <h2>Computer Engineering Student | CSE-AIML</h2>
-                <p>
-                    Passionate about technology, artificial intelligence,
-                    web development and leadership.
-                </p>
-                <a href="#projects" class="btn">Explore My Work</a>
-            </div>
-
-            <div class="about" id="about">
-                <h2>About Me</h2>
-                <p>
-                    I am a computer engineering student who enjoys
-                    exploring new technologies, developing skills
-                    and working on innovative ideas.
-                </p>
-            </div>
-
-            <div class="skills" id="skills">
-                <h2>My Skills</h2>
-                <p>HTML | CSS | Python | C | AI & ML</p>
-            </div>
-            <div class="projects" id="projects">
-                <h2>My Projects</h2>
-
-                <div class="project-container">
-
-                    <div class="project-card">
-                        <img src="project1.jpg" alt="Project 1">
-                        <h3>AI-Based Project</h3>
-                        <p>A project based on Artificial Intelligence and Machine Learning.</p>
-                    </div>
-
-                    <div class="project-card">
-                        <img src="project2.jpg" alt="Project 2">
-                        <h3>Web Development</h3>
-                        <p>A responsive website developed using HTML and CSS.</p>
-                    </div>
-
-                    <div class="project-card">
-                        <img src="project3.jpg" alt="Project 3">
-                        <h3>Python Project</h3>
-                        <p>A project developed using Python programming.</p>
-                    </div>
-
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="#contact">Get in touch</a>
+                </div>
+                <div class="social-links" aria-label="Social links">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:shoebmax123@gmail.com">Email</a>
                 </div>
             </div>
+            <div class="hero-photo-wrap">
+                <div class="photo-frame">
+                    <img src="shoeb.jpeg" alt="Portrait of Mohammed Shoeb Shaikh">
+                </div>
+                <p class="photo-caption">Learning by building, one project at a time.</p>
+            </div>
+        </section>
 
-            <div class="achievements" id="achievements">
-                <h2>Achievements & Certifications</h2>
-
-                <div class="achievement-container">
-
-                    <div class="achievement-card">
-                        <img src="certificate1.jpg" alt="Certificate">
-                        <h3>Technical Certification</h3>
-                        <p>Completed a technical course and gained new skills.</p>
-                    </div>
-
-                    <div class="achievement-card">
-                        <img src="certificate2.jpg" alt="Certificate">
-                        <h3>Leadership Recognition</h3>
-                        <p>Recognized for leadership and teamwork.</p>
-                    </div>
-
-                    <div class="achievement-card">
-                        <img src="certificate3.jpg" alt="Certificate">
-                        <h3>Project Achievement</h3>
-                        <p>Recognition for participation and project work.</p>
-                    </div>
-
+        <section class="section container" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Curious about how things work.</h2>
+            </div>
+            <div class="about-layout">
+                <p class="about-lead">
+                    I'm a Computer Engineering student specialising in Artificial Intelligence and Machine Learning.
+                    I like understanding how technology works and applying what I learn through hands-on practice.
+                </p>
+                <div class="about-note">
+                    <h3>What I'm exploring</h3>
+                    <p>Web development, Python, databases, cloud fundamentals and AI/ML.</p>
+                    <h3>What matters to me</h3>
+                    <p>Consistent learning, practical experience, teamwork and meaningful work.</p>
                 </div>
             </div>
+        </section>
 
-            <div class="contact" id="contact">
-                <h2>Get In Touch</h2>
-                <p>Have a project idea or want to connect? Feel free to contact me.</p>
-
-                <div class="contact-info">
-                    <p>Email: shoebmax123@gmail.com</p>
-                    <p>GitHub: <a href="https://github.com/yourusername">Visit GitHub</a></p>
-                    <p>LinkedIn: <a href="https://linkedin.com/in/yourusername">Visit LinkedIn</a></p>
-                </div>
-
-                <form>
-                    <input type="text" placeholder="Your Name">
-                    <input type="email" placeholder="Your Email">
-                    <textarea placeholder="Your Message"></textarea>
-                    <button type="submit">Send Message</button>
-                </form>
+        <section class="section container" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">TOOLS & TECHNOLOGIES</p>
+                <h2>Skills I'm developing</h2>
+                <p class="section-intro">A snapshot of the technologies I have been learning and using in my work.</p>
             </div>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>Programming</h3>
+                    <p>Python · C · JavaScript</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>Web development</h3>
+                    <p>HTML · CSS · Bootstrap · Express.js</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>Database</h3>
+                    <p>SQL Server · SQL</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>Cloud & tools</h3>
+                    <p>AWS · Git · GitHub · VS Code</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" id="projects">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2>Projects & practice</h2>
+                    <p class="section-intro">A few projects I'm working through as I build practical experience.</p>
+                </div>
+                <span class="section-aside">COURSEWORK / PERSONAL WORK</span>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-visual visual-web"><span>01</span><strong>WEB</strong></div>
+                    <div class="project-content">
+                        <p class="project-type">HTML · CSS · JAVASCRIPT</p>
+                        <h3>Profile Landing Page</h3>
+                        <p>A responsive personal profile page, published using GitHub Pages.</p>
+                        <span class="project-status">Project work</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-visual visual-cloud"><span>02</span><strong>AWS</strong></div>
+                    <div class="project-content">
+                        <p class="project-type">LAMBDA · S3 · SNS</p>
+                        <h3>Currency Rates ETL Pipeline</h3>
+                        <p>Fetches currency rates, transforms values into INR and stores processed data in S3.</p>
+                        <span class="project-status">Project work</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-visual visual-deploy"><span>03</span><strong>CI / CD</strong></div>
+                    <div class="project-content">
+                        <p class="project-type">AWS S3 · GITHUB ACTIONS</p>
+                        <h3>Static Website Deployment</h3>
+                        <p>A static website deployment workflow with automated updates through GitHub Actions.</p>
+                        <span class="project-status">Project work</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-visual visual-code"><span>04</span><strong>CRUD</strong></div>
+                    <div class="project-content">
+                        <p class="project-type">EXPRESS.JS · SQL SERVER · EC2</p>
+                        <h3>Full-Stack To-Do Application</h3>
+                        <p>A CRUD application connecting an Express.js backend with a SQL Server database.</p>
+                        <span class="project-status">Project work</span>
+                    </div>
+                </article>
+            </div>
+            <p class="project-note">Project descriptions can be updated with repository links, screenshots and final outcomes as each project is completed.</p>
+        </section>
+
+        <section class="section container" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+                <h2>Education</h2>
+            </div>
+            <article class="education-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div>
+                    <p class="project-type">UNDERGRADUATE</p>
+                    <h3>B.E. in Computer Engineering</h3>
+                    <p class="education-place">Saraswati College of Engineering · Kharghar</p>
+                    <p>Specialisation: Artificial Intelligence and Machine Learning (AIML).</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="section container" id="achievements">
+            <div class="section-heading">
+                <p class="eyebrow">BEYOND THE CLASSROOM</p>
+                <h2>Achievements & involvement</h2>
+                <p class="section-intro">Technical learning is one part of my journey; teamwork and leadership are another.</p>
+            </div>
+            <div class="achievement-grid">
+                <article class="achievement-card">
+                    <span class="achievement-mark">01</span>
+                    <h3>Leadership & teamwork</h3>
+                    <p>Experience contributing to student-led initiatives, coordinating with teams and taking responsibility.</p>
+                </article>
+                <article class="achievement-card">
+                    <span class="achievement-mark">02</span>
+                    <h3>Community involvement</h3>
+                    <p>Participation in community-focused activities and collaborative projects through student leadership.</p>
+                </article>
+                <article class="achievement-card">
+                    <span class="achievement-mark">03</span>
+                    <h3>Continuous learning</h3>
+                    <p>Building technical knowledge through coursework, practical assignments and independent exploration.</p>
+                </article>
+            </div>
+            <p class="project-note">Add your actual certificate images, award names and dates here when you are ready to publish them.</p>
+        </section>
+
+        <section class="section container contact-section" id="contact">
+            <div class="contact-copy">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have a question or an opportunity?</h2>
+                <p>I'm always open to learning, sharing ideas and connecting with people working on interesting things.</p>
+            </div>
+            <a class="button button-primary" href="mailto:shoebmax123@gmail.com">Send me an email <span aria-hidden="true">↗</span></a>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <h3>MS.</h3>
-            <p>Building skills, exploring technology and creating new opportunities.</p>
-
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-
-            <p class="copyright">
-                &copy; 2026 Mohammed Shoeb Shaikh. All Rights Reserved.
-            </p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#home">Shoeb<span>.</span></a>
+            <p>Designed and built by Mohammed Shoeb Shaikh.</p>
+            <p class="copyright">© 2026 Mohammed Shoeb Shaikh</p>
         </div>
     </footer>
-
-
 </body>
-
 </html>
